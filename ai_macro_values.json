@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T22:04:59.680Z",
+  "updated": "2026-12-09T06:11:34.553Z",
   "values": {
     "NVDA": {
       "price": 129.86,
@@ -54,8 +54,8 @@
       "change": -4.48
     },
     "LRCX": {
-      "price": 188.96,
-      "change": -5.1
+      "price": 188.97,
+      "change": -5.09
     },
     "INTC": {
       "price": 55.35,
@@ -86,8 +86,8 @@
       "change": 18.77
     },
     "CL=F": {
-      "price": 82.27,
-      "change": -2.48
+      "price": 82.15,
+      "change": -1.2
     },
     "BOTZ": {
       "price": 30.18,
@@ -114,12 +114,12 @@
       "change": 2.4
     },
     "BTC-USD": {
-      "price": 47329.99,
-      "change": 4.35
+      "price": 47498.44,
+      "change": 10.41
     },
     "DX-Y.NYB": {
-      "price": 104.74,
-      "change": -0.29
+      "price": 104.78,
+      "change": -0.11
     },
     "^TNX": {
       "price": 5,

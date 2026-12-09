@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08T21:44:07.063Z",
+  "updated": "2026-12-09T06:11:35.507Z",
   "symbol": "VVSM.DE",
   "name": "VanEck Semiconductor UCITS ETF USD A (XETR: VVSM)",
   "shares": 102.6,
-  "latestPriceEUR": 72.62,
-  "latestValueEUR": 7450.812,
+  "latestPriceEUR": 72.92,
+  "latestValueEUR": 7481.592,
   "allTimeHigh": 109.16,
-  "drawdownPercent": -33.47,
-  "sma20": 76.87,
-  "sma50": 86.02,
+  "drawdownPercent": -33.2,
+  "sma20": 77.26,
+  "sma50": 86.59,
   "exitSignal": "EXIT",
   "timestamps": [
     1765180800,
@@ -262,8 +262,7 @@
     1796198400,
     1796284800,
     1796371200,
-    1796630400,
-    1796716800
+    1796630400
   ],
   "closes": [
     53.98,
@@ -517,8 +516,7 @@
     78.48,
     81.92,
     76.94,
-    72.92,
-    72.62
+    72.92
   ],
   "holdings": {
     "NVDA": {
