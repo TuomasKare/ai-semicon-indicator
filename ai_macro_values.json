@@ -1,129 +1,129 @@
 {
-  "updated": "2026-12-11T03:29:47.643Z",
+  "updated": "2026-12-11T18:59:28.877Z",
   "values": {
     "NVDA": {
-      "price": 125.57,
-      "change": -9.54
+      "price": 127.89,
+      "change": -2.28
     },
     "MSFT": {
-      "price": 441.6,
-      "change": -1.87
+      "price": 441.63,
+      "change": -3.69
     },
     "AVGO": {
-      "price": 322.66,
-      "change": 1.73
+      "price": 351.98,
+      "change": 13.46
     },
     "GOOGL": {
-      "price": 271.98,
-      "change": -4.7
+      "price": 267.81,
+      "change": -6.93
     },
     "AMZN": {
-      "price": 249.89,
-      "change": -1.82
+      "price": 252.76,
+      "change": -0.98
     },
     "META": {
-      "price": 649.34,
-      "change": 3.78
+      "price": 683.79,
+      "change": 5.1
     },
     "THNQ": {
-      "price": 74.87,
-      "change": -4.77
+      "price": 75.21,
+      "change": -2.02
     },
     "SMH": {
-      "price": 413.49,
-      "change": -6.19
+      "price": 428.54,
+      "change": 1.23
     },
     "SOXX": {
-      "price": 128.74,
-      "change": -6.44
+      "price": 134.17,
+      "change": 1.75
     },
     "XSD": {
-      "price": 391.99,
-      "change": -5.79
+      "price": 403.47,
+      "change": 1.13
     },
     "TSM": {
-      "price": 324.26,
-      "change": -9.53
+      "price": 331.29,
+      "change": -2.79
     },
     "ASML": {
-      "price": 1247.01,
-      "change": -5.77
+      "price": 1309.44,
+      "change": -1.81
     },
     "AMAT": {
-      "price": 296.9,
-      "change": -7.68
-    },
-    "LRCX": {
-      "price": 177.87,
-      "change": -9.48
-    },
-    "INTC": {
-      "price": 53.28,
-      "change": -8.94
-    },
-    "AMD": {
-      "price": 407.45,
-      "change": -9.68
-    },
-    "ARM": {
-      "price": 152.12,
-      "change": -5.74
-    },
-    "QCOM": {
-      "price": 151.96,
-      "change": -6.18
-    },
-    "MU": {
-      "price": 709.77,
-      "change": -2.38
-    },
-    "AAPL": {
-      "price": 341.43,
-      "change": -1.28
-    },
-    "^VIX": {
-      "price": 26.23,
-      "change": 21.04
-    },
-    "CL=F": {
-      "price": 80.12,
-      "change": -1.8
-    },
-    "BOTZ": {
-      "price": 29.17,
-      "change": -4.01
-    },
-    "ITA": {
-      "price": 72.42,
-      "change": -1.03
-    },
-    "BDRY": {
-      "price": 13.48,
-      "change": -3.23
-    },
-    "FXI": {
-      "price": 30.9,
+      "price": 310.42,
       "change": -0.52
     },
+    "LRCX": {
+      "price": 182.81,
+      "change": -4
+    },
+    "INTC": {
+      "price": 54.94,
+      "change": -1.25
+    },
+    "AMD": {
+      "price": 420.02,
+      "change": -2.02
+    },
+    "ARM": {
+      "price": 158.2,
+      "change": 2.83
+    },
+    "QCOM": {
+      "price": 156.33,
+      "change": 0.26
+    },
+    "MU": {
+      "price": 759.68,
+      "change": 12.03
+    },
+    "AAPL": {
+      "price": 340.99,
+      "change": -2.42
+    },
+    "^VIX": {
+      "price": 22.79,
+      "change": -2.02
+    },
+    "CL=F": {
+      "price": 77.3,
+      "change": -5.26
+    },
+    "BOTZ": {
+      "price": 29.67,
+      "change": -0.32
+    },
+    "ITA": {
+      "price": 73.89,
+      "change": 2.71
+    },
+    "BDRY": {
+      "price": 13.8,
+      "change": -1.32
+    },
+    "FXI": {
+      "price": 31.54,
+      "change": 0.7
+    },
     "GLD": {
-      "price": 338.14,
-      "change": -2.53
+      "price": 341.35,
+      "change": -1.45
     },
     "GDX": {
-      "price": 78.49,
-      "change": -5.27
+      "price": 79.68,
+      "change": -3.06
     },
     "BTC-USD": {
-      "price": 46733.36,
-      "change": -1.41
+      "price": 46747.63,
+      "change": -1.38
     },
     "DX-Y.NYB": {
-      "price": 105.64,
-      "change": 0.96
+      "price": 105.54,
+      "change": 0.86
     },
     "^TNX": {
-      "price": 4.93,
-      "change": -1.85
+      "price": 4.89,
+      "change": -2.26
     }
   },
   "failed": []
