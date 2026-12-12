@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:03:32.438Z",
+  "updated": "2026-12-12T10:31:22.279Z",
   "values": {
     "NVDA": {
       "price": 127.53,
@@ -114,8 +114,8 @@
       "change": -4.06
     },
     "BTC-USD": {
-      "price": 47636.13,
-      "change": 0.72
+      "price": 47699.84,
+      "change": 0.85
     },
     "DX-Y.NYB": {
       "price": 105.51,
